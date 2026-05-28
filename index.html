@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Style</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+          <h1 class="logo">Fashion Style</h1>
+    
+          <ul>
+            <li><a href="#home">Accueil</a></li>
+            <li><a href="#products">Produits</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+    
+        <section class="hero" id="home">
+          <div class="hero-text">
+            <h2>Nouvelle Collection 2026</h2>
+            <p>Découvrez des vêtements élégants et modernes pour hommes et femmes.</p>
+            <a href="#products" class="btn">Acheter Maintenant</a>
+          </div>
+    
+          <div class="hero-image">
+            <img src="HAUT.JPG" alt="mode">
+          </div>
+        </section>
+      </header>
+    
+      <section class="products" id="products">
+        <h2>Nos Produits</h2>
+    
+        <div class="product-container">
+    
+          <div class="card">
+            <img src="Classy.jpg" alt="T-shirt">
+            <h3>T-shirt Premium</h3>
+            <p>12 000 FCFA</p>
+            <button onclick="acheter('T-shirt Premium')">Acheter</button>
+          </div>
+          <div class="card">
+            <img src="ensemble.jpg" alt="Robe">
+            <h3>Robe Élégante</h3>
+            <p>25 000 FCFA</p>
+            <button onclick="acheter('Robe Élégante')">Acheter</button>
+          </div>
+    
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=800&auto=format&fit=crop" alt="Mode femme">
+            <h3>Style Femme</h3>
+            <p>18 000 FCFA</p>
+            <button onclick="acheter('Style Femme')">Acheter</button>
+          </div>
+    
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?q=80&w=800&auto=format&fit=crop" alt="Chemise">
+            <h3>Chemise Homme</h3>
+            <p>20 000 FCFA</p>
+            <button onclick="acheter('Chemise Homme')">Acheter</button>
+          </div>
+    
+        </div>
+      </section>
+    
+      <section class="about" id="about">
+        <h2>À propos</h2>
+        <p>
+          Fashion Style est une boutique moderne spécialisée dans la vente d'habits tendance.
+          Nous proposons des vêtements de qualité avec un design élégant.
+        </p>
+      </section>
+      <section class="contact" id="contact">
+        <h2>Contact</h2>
+    
+        <form>
+          <input type="text" placeholder="Votre nom" required>
+          <input type="email" placeholder="Votre email" required>
+          <textarea placeholder="Votre message"></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+      </section>
+    
+      <footer>
+        <p>© 2026 Fashion Style - Tous droits réservés.</p>
+      </footer>
+    
+      <script src="script.js"></script>
+</body>
+</html>
